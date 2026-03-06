@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@100..900&family=Playwrite+NZ+Basic:wght@100..400&display=swap');
+body {
+    background-color: rgb(68, 5, 5);
+    background image: url("imagehttps://drive.google.com/file/d/1IsvoNM-doSThyAQfDO5Mb3hMpauFsYA3/view?authuser=0&usp=classroom_web");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.dot{
+    border-style: groove;
+}
+
+div{
+    width:300px;
+    height:200px;
+    background-color: gray;
+    padding:50;
+    border:10px solid rgb(86, 86, 87);
+    margin-top:100px;
+    margin-left:100px;
+    text-align: justify;
+    text-decoration-line: underline;
+    font-family:"Noto Serif Thai", cursive;
+    font-size: 20px;
+    font-style:italic;
+    font-weight: bold;
+}
